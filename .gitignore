@@ -1,0 +1,7 @@
+build/
+lab6
+single_file/lab6
+*.o
+*.out
+results.csv
+benchmark_plot.png
